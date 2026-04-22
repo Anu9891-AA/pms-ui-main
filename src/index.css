@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Helvetica Neue",
+    "Helvetica", "Arial", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: rgb(255, 255, 255);
+}
+
+code {
+  font-family: "Montserrat";
+}
+
+.react-table {
+  overflow-x: auto;
+  border: "1px solid red";
+  width: "500px";
+  float: "left";
+  height: "500px";
+  position: "relative";
+}
+
+.loader {
+  align-items: center;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  width: 100vw;
+}
+
+.loader__image {
+  height: 3rem;
+  width: 3rem;
+}
+
+.sticky-header {
+  position: "-webkit-sticky";
+  position: "sticky";
+  top: 0;
+  z-index: 99999;
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
